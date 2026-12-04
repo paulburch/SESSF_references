@@ -66,3 +66,9 @@ English.
   Where a report is already here as a stand-alone paper (e.g. Haddon2013tier4,
   Sporcic2020tier4-dec) the review reuses that key, although its page numbers
   come from the Tuck chapter version.
+- 5 Dec 2026 (Paul asked): 93 entries added for the SBT otolith-image ageing
+  paper (`papers/SBT_otolith_ageing`): SBT and bluefin ageing and growth,
+  otolith weight and shape as age predictors, image/ML and FT-NIRS ageing.
+  Journal entries built from Crossref metadata for checked DOIs; reports from
+  their title pages. Mayne et al. 2021 (Mol Ecol Resour, fish DNA-methylation
+  clocks) left out: retracted in 2025. 672 entries; `check_bib.R` clean.
